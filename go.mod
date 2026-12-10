@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/Distortions81/impsynth v0.1.3
-	github.com/hajimehoshi/ebiten/v2 v2.10.6
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
 	github.com/zeebo/blake3 v0.2.4
 )
 
